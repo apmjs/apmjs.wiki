@@ -4,9 +4,8 @@
 
 本文档概要性地描述设计方案。其他操作规范细节包括版本发布规则、依赖方式请参考：
 
-* [发版和依赖约定](http://agroup.baidu.com/sfr/md/article/300490)
-* [包管理 cli 使用说明](http://agroup.baidu.com/sfr/md/article/300059)
-* [编译部署说明（待完成）]()
+* [发版和依赖约定](https://github.com/harttle/apmjs/wiki/CLI-Usage)
+* [包管理 cli 使用说明](https://github.com/harttle/apmjs/wiki/CLI-Usage)
 
 ## 设计思想
 
