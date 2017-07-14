@@ -4,8 +4,8 @@
 
 本文档概要性地描述设计方案。其他操作规范细节包括版本发布规则、依赖方式请参考：
 
-* [Semantic Versioning](https://github.com/harttle/apmjs/wiki/Semantic-Versioning)
-* [CLI Usage](https://github.com/harttle/apmjs/wiki/CLI-Usage)
+* [[Semantic Versioning]]
+* [[CLI Usage]]
 
 ## 设计思想
 
@@ -29,7 +29,7 @@
 
 本方案意在从包管理的维度解决代码复用的问题，编译打包等线上优化方案可以独立存在。
 
-目前状态：每个页面全量打包，将来迁移到 @yuanwei 的公共 AMD 服务。
+目前状态：每个页面全量打包，将来迁移到 Jet 静态服务。
 
 ## 实现方案
 
@@ -49,5 +49,3 @@
 ### 命令行工具
 
 需要提供类 npm 的命令行工具，绑定到私有包管理服务。
-
-目标使用方式请参考： http://agroup.baidu.com/sfr/md/article/300059
