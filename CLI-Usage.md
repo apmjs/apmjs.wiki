@@ -1,5 +1,3 @@
-# APM cli 使用说明
-
 > APM CLI 尚未开发完成，这里提供如何使用 npm cli 来使用我们的包管理服务。
 
 Web 服务地址：http://apmjs.baidu.com
