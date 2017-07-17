@@ -7,8 +7,8 @@
 ## Tutorials
 
 * [[Get Started]]
-* [[Publish a Package]]
-* [[Build with APM]]
+* [[Publishing Packages]]
+* [[Production Workflow]]
 
 ## Related Spec
 
