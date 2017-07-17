@@ -49,3 +49,8 @@
 ### 命令行工具
 
 需要提供类 npm 的命令行工具，绑定到私有包管理服务。
+
+### Related Spec
+
+* https://github.com/defunctzombie/package-browser-field-spec
+* http://semver.org/
