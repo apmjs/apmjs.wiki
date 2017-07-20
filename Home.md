@@ -1,8 +1,4 @@
-# APM Philosophy
-
-> APM is designed for enterprise use, to depend on, extract, and bundle AMD-enabled npm packages.
-
-* Do not repeat yourself.
+APM is designed for enterprise use, to depend on, extract, and bundle AMD-enabled npm packages. Checkout [[APM Philosophy]] to see what hypothesis APM made.
 
 ## Tutorials
 
