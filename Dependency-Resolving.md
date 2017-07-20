@@ -1,3 +1,5 @@
+This article describes the dependency resolving related algorithms, as well as the worst-case complexity accordingly.
+
 ## Dependency Resolving
 
 To **resolve dependencies of a package `package`**, run the following steps:
