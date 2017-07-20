@@ -6,6 +6,13 @@ APM is designed for enterprise use, to depend on, extract, and bundle AMD-enable
 * [[Publishing Packages]]
 * [[Production Workflow]]
 
+## Roadmap
+
+* [x] NPM functionality
+* [ ] Bundling
+* [ ] Validating & Publishing
+* [ ] Extracting & Building Utility
+
 ## Related Spec
 
 * https://github.com/defunctzombie/package-browser-field-spec
