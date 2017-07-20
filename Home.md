@@ -10,3 +10,4 @@ APM is designed for enterprise use, to depend on, extract, and bundle AMD-enable
 
 * https://github.com/defunctzombie/package-browser-field-spec
 * http://semver.org/
+* https://docs.npmjs.com/files/package.json
