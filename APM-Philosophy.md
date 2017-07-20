@@ -1,4 +1,4 @@
-Despite npm runs well in Node.js, package managers works poorly for AMD modules. This is why we came out with APM, here are the hypothesis.
+Despite npm runs well in Node.js, package managers works poorly for AMD modules. This is why we came out with APM, and here are our assumptions:
 
 ## Frontend packages always collide
 
