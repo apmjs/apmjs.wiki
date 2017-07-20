@@ -1,6 +1,8 @@
+Despite npm runs well in Node.js, package managers works poorly for AMD modules. This is why we came out with APM, here are the hypothesis.
+
 ## Frontend packages always collide
 
-Despite npm runs well in Node.js, package managers works poorly for AMD modules. For historical reasons, JavaScript standards are poorly implemented, especially in modularization aspects. Libraries rarely cause no global side-effect, thus it's difficult to run multiple versions of a same package.
+For historical reasons, JavaScript standards are poorly implemented, especially in modularization aspects. Libraries rarely cause no global side-effect, thus it's difficult to run multiple versions of a same package.
 
 APM chooses to embrace this situation, by restricting every package to be single-versioned upon deployment. This requires conflict checking when `npm install`, and additional [dependency resolving strategies][dr] to pickup the right version (rather than the latest matching version).
 
