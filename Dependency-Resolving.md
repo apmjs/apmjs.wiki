@@ -36,6 +36,6 @@ To check if {`name`, `version`} is compliant with `dependencyTree`, a walk throu
 
 ## Algorithm Complexity
 
-Given the total package count N, and average matching-version count M, the overall worst-case complexity of **resolve dependencies of a package `package`** algorithm will reach O(N*N*M), in which O(N) for install attempts, O(M) for fallbacks, and O(N) for compliance checking.
+Given the total package count N, and average matching-version count M, the overall worst-case complexity of **resolve dependencies of a package `package`** algorithm will reach O(N\*N\*M), in which O(N) for install attempts, O(M) for fallbacks, and O(N) for compliance checking.
 
-With the optimized *compliance checking* implemented, the complexity of compliance checking is O(1), thus the overall worst-case complexity will be O(N*M).
+With the optimized **compliance checking** implemented, the complexity of compliance checking is O(1), thus the overall worst-case complexity will be O(N*M).
