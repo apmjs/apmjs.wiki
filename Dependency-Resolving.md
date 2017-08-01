@@ -30,7 +30,7 @@ To **get information for package `name`** (async), run the following steps:
 
 Upon conflict, a warning will always be printed by *Conflict Checking*. To avoid sweeping upgrades, the dependency resolving need to continue. In the meantime, it's a good policy to upgrade the conflicting node. This means:
 
-> If you're outdated and conflict with others, apmjs prints a warning and makes you updated.
+**If you're outdated and conflict with others, apmjs prints a warning and makes you updated.**
 
 ## Conflict Checking
 
