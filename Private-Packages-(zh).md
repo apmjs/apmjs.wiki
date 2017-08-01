@@ -18,14 +18,15 @@ AMD 直接采用了 NPM 的机制来维护 *Scoped Package*。本文介绍如何
 
 ## 防止发布到外网
 
-对于私有包，我们希望能够防止不小心发布到外网（由于 NPM 发布的包是不可撤回的）。对于 Scoped Package，`npm publish --access` 默认为 `private`，因此发布时 NPM 会以 402 Payment Required 拒绝。因此只需要符合如下规范：
+对于私有包，我们希望能够防止不小心发布到外网（由于 NPM 发布的包是不可撤回的）。对于 Scoped Package，`npm publish --access` 默认为 `private`，因此发布时 NPM 会以 402 Payment Required 拒绝。因此只需要符合如下规范就不会不小心发布到外网：
 
 * 私有包名总是添加 Scope，比如 `@baidu/foo`
 
-> 另外，为了防止不小心发布，可以设置 `"private": true`，参考：<https://docs.npmjs.com/files/package.json>
-
+> 另外，为了防止不小心发布，可以设置 `"private": true`，参考：[package.json][pkg]。
 ## 相关链接
 
 * Scoped Packages: <https://docs.npmjs.com/misc/scope>
 * NPM Publish: <https://docs.npmjs.com/cli/publish>
 * NPM Enterprise: <https://www.npmjs.com/enterprise>
+
+[pkg]: https://docs.npmjs.com/files/package.json>
