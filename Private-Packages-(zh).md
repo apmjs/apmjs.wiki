@@ -7,9 +7,7 @@ AMD 直接采用了 NPM 的机制来维护 *Scoped Package*。本文介绍如何
 
 需要在 APM 上使用私有 NPM 包时，可以配置 NPM 镜像或者代理服务器。完成后会得到 Registry URL，例如：`http://apmjs.baidu.com`
 
-## 发布私有包
-
-### 发布到私有服务器
+## 发布到私有服务器
 
 以发布到 `http://apmjs.baidu.com` 为例：
 
@@ -18,7 +16,7 @@ AMD 直接采用了 NPM 的机制来维护 *Scoped Package*。本文介绍如何
 3. 软件包命名：在 `package.json` 中 `name` 字段应当包含 Scope，如：`{"name": "@baidu/foo"}`
 4. 发布：`npm publish`
 
-### 防止发布到外网
+## 防止发布到外网
 
 对于私有包，我们希望能够防止不小心发布到外网（由于 NPM 发布的包是不可撤回的）。对于 Scoped Package，`npm publish --access` 默认为 `private`，因此发布时 NPM 会以 402 Payment Required 拒绝。因此只需要符合如下规范：
 
