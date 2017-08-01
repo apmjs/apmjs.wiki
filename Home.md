@@ -3,15 +3,17 @@ APM is designed for enterprise use, to depend on, extract, and bundle AMD-enable
 ## Tutorials
 
 * [[Get Started]]
-* [[Publishing Packages]]
+* [[Private Packages (zh)]]
+* [[Semantic Versioning (zh)]]
 * [[Production Workflow]]
 
 ## Roadmap
 
-* [x] NPM functionality
-* [ ] Bundling
-* [ ] Validating & Publishing
-* [ ] Extracting & Building Utility
+* [x] NPM Functionality (publish, view, search, ...)
+* [x] Extracting (extract all packages, generate index.json)
+* [x] Installation (fresh install, install a package, resave dependencies)
+* [ ] Updating/Upgrading
+* [ ] Validating
 
 ## Related Spec
 
