@@ -1,5 +1,3 @@
-# 私有软件包
-
 **Scoped Package** 是 NPM 对私有软件包的解决方案，这些软件包可以发布在私有服务器上，也可以发布者 NPM 官方服务器（需要付费）。
 AMD 直接采用了 NPM 的机制来维护 *Scoped Package*。本文介绍如何通过 *私有服务器* 和 *Scoped Package* 来进行私有包的开发。
 
