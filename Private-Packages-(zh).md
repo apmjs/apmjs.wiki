@@ -1,11 +1,11 @@
+## 私有包与私有服务器
+
 **Scoped Package** 是 NPM 对私有软件包的解决方案，这些软件包可以发布在私有服务器上，也可以发布者 NPM 官方服务器（需要付费）。
 AMD 直接采用了 NPM 的机制来维护 *Scoped Package*。本文介绍如何通过 *私有服务器* 和 *Scoped Package* 来进行私有包的开发。
 
-> Scoped Package 是指添加前缀命名空间的软件包（例如`@baidu/foo`），Private Package 是指私有软件包。后者可以通过私有镜像服务器或付费 NPM 实现，而前者可以是 Private Package，也可以是 Public Package（例如 NPM Org）。
-
-## 私有服务器
-
 需要在 APM 上使用私有 NPM 包时，可以配置 NPM 镜像或者代理服务器。完成后会得到 Registry URL，例如：`http://apmjs.baidu.com`
+
+> Scoped Package 是指添加前缀命名空间的软件包（例如`@baidu/foo`），Private Package 是指私有软件包。后者可以通过私有镜像服务器或付费 NPM 实现，而前者可以是 Private Package，也可以是 Public Package（例如 NPM Org）。
 
 ## 发布到私有服务器
 
