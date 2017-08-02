@@ -2,7 +2,7 @@ APM is designed for enterprise use, to depend on, extract, and bundle AMD-enable
 
 ## Tutorials
 
-* [[Get Started]]
+* [[Get Started (zh)]]
 * [[Private Packages (zh)]]
 * [[Semantic Versioning (zh)]]
 * [[Production Workflow]]
