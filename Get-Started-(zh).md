@@ -59,3 +59,9 @@ APM 包是一种特殊的 NPM 包，发布一个 APM 包和发布 NPM 包没有�
 ```
 
 APM 会识别其中的 `dist/foo.min.js` 作为 AMD 包的文件地址。
+
+## 参考链接
+
+* 一个完整 APM 包发布、安装的示例： https://github.com/jetwg/apm-demo
+* package.json 文档： https://docs.npmjs.com/files/package.json
+* 现有的 `browser` 字段规范： https://github.com/defunctzombie/package-browser-field-spec
