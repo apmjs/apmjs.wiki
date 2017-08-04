@@ -53,7 +53,7 @@ APM 包是一种特殊的 NPM 包，发布一个 APM 包和发布 NPM 包没有�
 ```bash
 {
   "name": "foo",
-  "index": "foo.js",
+  "main": "foo.js",
   "browser": "dist/foo.min.js"
 }
 ```
