@@ -22,6 +22,7 @@ apm install foo
 ```
 .
 └── amd_modules
+    ├── foo.js
     ├── foo
     │   ├── index.js
     │   ├── one.js
@@ -43,6 +44,19 @@ cat amd_modules/index.json
   }
 ]
 ```
+
+其中 `foo.js` 的存在使得整个 `amd_modules` 目录符合 AMD 规范。其内容如下：
+
+```javascript
+define(['./foo/index'], function (mod) { return mod; })
+```
+
+## 使用 AMD Modules
+
+`amd_modules` 目录符合 AMD 规范，使用 apm 安装的包非常简单：
+
+1. 设置 RequireJS 的 `baseUrl` 到 `amd_modules` 目录。
+2. 直接 `require` 你安装的包名。例如 `foo` 会引用到 `foo.js`，它会帮你找到对应的主文件。
 
 ## 发布一个包
 
