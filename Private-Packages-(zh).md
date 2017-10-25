@@ -7,6 +7,14 @@ AMD 直接采用了 NPM 的机制来维护 *Scoped Package*。本文介绍如何
 
 > Scoped Package 是指添加前缀命名空间的软件包（例如`@baidu/foo`），Private Package 是指私有软件包。后者可以通过私有镜像服务器或付费 NPM 实现，而前者可以是 Private Package，也可以是 Public Package（例如 NPM Orgs）。
 
+## 下载私有镜像的包
+
+可以配置根据包名的前缀来选择镜像，例如 `@baidu/` 前缀的包都走 `http://apmjs.baidu.com` 下载：
+
+```bash
+npm config set @baidu:registry http://apmjs.baidu.com
+```
+
 ## 发布到私有服务器
 
 以发布到 `http://apmjs.baidu.com` 为例：
