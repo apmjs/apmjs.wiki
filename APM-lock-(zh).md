@@ -4,11 +4,7 @@ APM lock 用来锁定开发完成时的版本，保证后续的测试和部署�
 
 ## lock 机制
 
-APM 的 lock 机制与 NPM 大致相同。即在 `package.json` 之外设立一个 `amd-lock.json`，其中保存开发时真正安装的具体版本、来源，以及校验信息。
-
-## 如何锁定版本
-
-每次 install, update 等操作后，apm 都会自动更新 `amd-lock.json` 中的信息。你只需要把这个文件提交到代码仓库中，这样后续开发、测试和部署时就可以下载到相同的版本。
+APM 的 lock 机制与 NPM 大致相同。即在 `package.json` 之外设立一个 `amd-lock.json`，其中保存开发时真正安装的具体版本、来源，以及校验信息。每次 install, update 等操作 apm 都会相应地更新 `amd-lock.json`。你只需要把这个文件提交到代码仓库中，这样后续的 install 就可以得到相同的版本。
 
 见 <https://github.com/npm/npm/issues/17979>
 
@@ -42,12 +38,35 @@ npm install --save xxx@2.3.3
 
 此时 `package.json` 和 `amd-lock.json` 也会相应地改变。
 
-## amd-lock.json
+## 与 NPM Lock 的区别
 
-格式大致与 [NPM lock][package-lock.json] 相同。但有如下区别：
+`amd-lock.json` 的格式大致与 [NPM lock][package-lock.json] 相同。但有如下区别：
 
-* 不包含 lock 文件版本字段，以及互相之间的依赖信息（require 字段）。
-* 不反应未保存的依赖。只有在 `package.json` 中声明的依赖，以及它们的递归依赖才会被记录在 `amd-lock.json` 中。
+### 不包含 lockfileVersion 字段
+
+`amd-lock.json` 与 `package.json` 同样是 APM 配置文件，其格式应当保持稳定。
+
+### 不包含 require 字段
+
+* `amd-lock.json` 只保存 `dependencies` 声明的依赖树中的包
+* `amd-lock.json` 只解决锁定版本的问题，依赖关系由 `dependencies` 解决。
+
+### 不包含 resolved 字段
+
+* `amd-lock.json` 只解决锁定版本的问题，缓存通过别的方式解决。
+* NPM 源取决于开发者所在的网络环境，不应进入代码库
+
+### 不反应未保存的依赖
+
+只有在 `package.json` 中声明的依赖，以及它们的递归依赖才会被记录在 `amd-lock.json` 中，其他本地依赖会被忽略。否则：
+
+* 开发者会提交无用依赖进代码库，产生无关代码 diff
+
+### lock 要符合 package.json
+
+`amd-lock.json` 不满足 `package.json` 要求时，会更新 `amd-lock.json`。否则：
+
+* 更新 `package.json` 后仍然无法更新软件。
 
 [semver]: http://semver.org
 [package-lock.json]: https://docs.npmjs.com/files/package-lock.json
