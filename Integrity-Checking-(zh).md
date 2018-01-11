@@ -10,9 +10,10 @@ apm 下载 registry 给出的 tar 包时，会创建一个写入文件流和一�
 
 ## 缓存检查
 
-在命中缓存时，如果不存在 lock 文件则直接使用缓存。如果存在 lock 文件，则在使用缓存前进行完整性检查。规则如下：
+在命中缓存时，会根据包的 integrity 来检查是否可用。如果存在 lock 文件，则优先使用该文件中的完整性戳。规则如下：
 
 * 将 lock 中的 [integrity][sri] 与缓存的文件进行比对。
+* 如果没有 lock，将 registry 提供的 integrity/shasum（前者优先）与文件进行比对。
 
 [amd-lock]: https://github.com/apmjs/apmjs/wiki/APM-lock-(zh)
 [registry]: https://docs.npmjs.com/misc/registry
